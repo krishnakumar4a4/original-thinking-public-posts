@@ -7,8 +7,8 @@ authorTitle: ""
 authorAvatar: "https://avatars.githubusercontent.com/u/13786546?v=4"
 rawNoteDate: "Dec 6, 2026 • 12:34 AM"
 rawNoteContext: "Home"
-createdAt: "2026-12-05T19:04:38.512Z"
-savedAt: "2026-12-05T19:04:50.988Z"
+createdAt: "2026-12-05T19:06:24.362Z"
+savedAt: "2026-12-05T19:06:29.913Z"
 publishedRepo: "krishnakumar4a4/original-thinking-public-posts"
 publicShareUrl: "https://original-thinking.github.io/?u=krishnakumar4a4&repo=original-thinking-public-posts&post=original-thinking-launch&b=master"
 artifactsGenerated: [{"type":"x-image-carousel","label":"X 2-Image Carousel (2 PNGs, 1080x1080)","generatedAt":"2026-12-05T17:18:30.214Z"},{"type":"x-image-carousel","label":"X 2-Image Carousel (2 PNGs, 1080x1350)","generatedAt":"2026-12-05T17:21:53.841Z"},{"type":"linkedin-pdf","label":"LinkedIn PDF Carousel (1080x1350)","generatedAt":"2026-12-05T17:24:21.074Z"},{"type":"linkedin-text","label":"LinkedIn Text Post","generatedAt":"2026-12-05T17:30:39.361Z"},{"type":"x-thread","label":"X (Twitter) 2-Tweet Thread","generatedAt":"2026-12-05T17:31:24.695Z"},{"type":"linkedin-text","label":"LinkedIn Text Post","generatedAt":"2026-12-05T17:34:35.011Z"},{"type":"x-thread","label":"X (Twitter) 2-Tweet Thread","generatedAt":"2026-12-05T17:34:35.011Z"},{"type":"x-image-carousel","label":"X 2-Image Carousel (2 PNGs, 1080x1080, Ocean Blueprint)","generatedAt":"2026-12-05T19:01:46.413Z"}]
@@ -20,7 +20,8 @@ tags:
 
 # ✨ Version 1: AI Polished Post
 
-OriginalThinking.github.io 
+Launching https://original-thinking.github.io
+
 A place to share your human thinking for your social media post to make it standout from the AI slop.
 
 The idea is that every social media post carries a touch of human emotion, yet AI-generated content often makes this invisible. Additionally, audiences are increasingly developing resistance to standard feed content thinking its mostly AI generated even though they may have used it just for grammatically corrections and sentence framing.
